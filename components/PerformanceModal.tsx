@@ -2,7 +2,16 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { fireGtag, CONV } from "@/lib/conversions";
+import { fireGtag, CONV, pushDataLayerEvent } from "@/lib/conversions";
+
+function getUtmParams(): Record<string, string> {
+  if (typeof window === 'undefined') return {};
+  const p = new URLSearchParams(window.location.search);
+  const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'];
+  const result: Record<string, string> = {};
+  keys.forEach(k => { const v = p.get(k); if (v) result[k] = v; });
+  return result;
+}
 
 type Step = 1 | 2 | 3 | "done";
 
@@ -23,6 +32,8 @@ export default function PerformanceModal() {
     sport: "", goal: "", timeline: "", training: "", name: "", phone: "", email: "",
   });
   const [submitting, setSubmitting] = useState(false);
+  const [honeypot, setHoneypot] = useState('');
+  const [consentMarketing, setConsentMarketing] = useState(false);
 
   useEffect(() => {
     const handleOpen = () => setOpen(true);
@@ -50,14 +61,24 @@ export default function PerformanceModal() {
 
   const submitForm = async () => {
     if (!step3Valid) return;
+    if (honeypot !== '') return; // honeypot triggered
     setSubmitting(true);
     try {
+      const utms = getUtmParams();
       await fetch("https://api.stridephysiohealth.com.au/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ source: "performance-modal", ...formData }),
+        body: JSON.stringify({
+          source: "performance-modal",
+          ...formData,
+          ...utms,
+          hp: honeypot,
+          consent_marketing: consentMarketing,
+          consent_marketing_at: consentMarketing ? new Date().toISOString() : null,
+        }),
       });
     } catch {}
+    pushDataLayerEvent(CONV.leadForm, { value: 1.0, currency: "AUD" });
     setSubmitting(false);
     setStep("done");
   };
@@ -219,6 +240,18 @@ export default function PerformanceModal() {
                     />
                   </div>
                 ))}
+                {/* Honeypot — hidden from users, catches bots */}
+                <input type="text" name="website" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" value={honeypot} onChange={e => setHoneypot(e.target.value)} />
+                {/* Marketing consent */}
+                <label style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)', cursor: 'pointer', marginBottom: 12 }}>
+                  <input
+                    type="checkbox"
+                    checked={consentMarketing}
+                    onChange={e => setConsentMarketing(e.target.checked)}
+                    style={{ marginTop: 2, flexShrink: 0 }}
+                  />
+                  Send me training tips and updates from Stride (unsubscribe any time)
+                </label>
                 <button onClick={submitForm} disabled={!step3Valid || submitting}
                   style={{ width: "100%", background: step3Valid ? "var(--blue)" : "rgba(255,255,255,0.08)", color: step3Valid ? "#fff" : "rgba(255,255,255,0.2)", border: "none", borderRadius: 8, padding: 14, fontWeight: 700, fontSize: "0.86rem", letterSpacing: "0.04em", textTransform: "uppercase", cursor: step3Valid ? "pointer" : "not-allowed", marginBottom: 10, transition: "all 0.2s" }}>
                   {submitting ? "Submitting..." : "Submit my details →"}

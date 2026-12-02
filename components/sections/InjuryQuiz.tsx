@@ -70,6 +70,8 @@ export default function InjuryQuiz() {
   const [phase, setPhase] = useState<"quiz" | "capture" | "result">("quiz");
   const [submitting, setSubmitting] = useState(false);
   const [band, setBand] = useState("");
+  const [honeypot, setHoneypot] = useState('');
+  const [consentMarketing, setConsentMarketing] = useState(false);
   const [trainingJump, setTrainingJump] = useState(false);
 
   useEffect(() => {
@@ -138,6 +140,7 @@ export default function InjuryQuiz() {
 
   const submitCapture = async () => {
     if (!captureValid) return;
+    if (honeypot !== '') return; // honeypot triggered
     setSubmitting(true);
     const total = scores.slice(0, 5).reduce((a, b) => a + b, 0);
     const b = getBand(total);
@@ -154,6 +157,9 @@ export default function InjuryQuiz() {
           quiz_score: total,
           quiz_band: b,
           quiz_answers: scores,
+          hp: honeypot,
+          consent_marketing: consentMarketing,
+          consent_marketing_at: consentMarketing ? new Date().toISOString() : null,
         }),
       });
     } catch {}
@@ -377,6 +383,18 @@ export default function InjuryQuiz() {
                 outline: "none",
               }}
             />
+            {/* Honeypot — hidden from users, catches bots */}
+            <input type="text" name="website" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" value={honeypot} onChange={e => setHoneypot(e.target.value)} />
+            {/* Marketing consent */}
+            <label style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)', cursor: 'pointer', marginBottom: 12 }}>
+              <input
+                type="checkbox"
+                checked={consentMarketing}
+                onChange={e => setConsentMarketing(e.target.checked)}
+                style={{ marginTop: 2, flexShrink: 0 }}
+              />
+              Send me training tips and updates from Stride (unsubscribe any time)
+            </label>
             <button
               onClick={submitCapture}
               disabled={submitting || !captureValid}

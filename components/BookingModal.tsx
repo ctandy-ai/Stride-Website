@@ -38,6 +38,8 @@ export default function BookingModal() {
     sport: "", injury: "", duration: "", notes: "", urgency: "", prog: "", name: "", phone: "", email: "",
   });
   const [submitting, setSubmitting] = useState(false);
+  const [honeypot, setHoneypot] = useState('');
+  const [consentMarketing, setConsentMarketing] = useState(false);
 
   // Capture UTMs into sessionStorage on mount so they persist across page navigation
   useEffect(() => {
@@ -95,9 +97,17 @@ export default function BookingModal() {
 
   const submitForm = async () => {
     if (!step3Valid) return;
+    if (honeypot !== '') return; // honeypot triggered
     setSubmitting(true);
     const utms = getUtmParams();
-    const payload = JSON.stringify({ source: "booking-modal", ...formData, ...utms });
+    const payload = JSON.stringify({
+      source: "booking-modal",
+      ...formData,
+      ...utms,
+      hp: honeypot,
+      consent_marketing: consentMarketing,
+      consent_marketing_at: consentMarketing ? new Date().toISOString() : null,
+    });
     try {
       await fetch("https://api.stridephysiohealth.com.au/lead", {
         method: "POST",
@@ -312,6 +322,18 @@ export default function BookingModal() {
                 />
               </div>
             ))}
+            {/* Honeypot — hidden from users, catches bots */}
+            <input type="text" name="website" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" value={honeypot} onChange={e => setHoneypot(e.target.value)} />
+            {/* Marketing consent */}
+            <label style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)', cursor: 'pointer', marginBottom: 12 }}>
+              <input
+                type="checkbox"
+                checked={consentMarketing}
+                onChange={e => setConsentMarketing(e.target.checked)}
+                style={{ marginTop: 2, flexShrink: 0 }}
+              />
+              Send me training tips and updates from Stride (unsubscribe any time)
+            </label>
             <button
               style={step3Valid && !submitting ? btnBase : btnDisabled}
               disabled={!step3Valid || submitting}
