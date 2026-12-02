@@ -76,7 +76,7 @@ export default function ScorePage() {
     },
     {
       q: "Where are you located?",
-      a: "We're at 13 Puckle Street, Moonee Ponds VIC 3039. Free on-site and street parking available. We're 10 minutes from the city and close to public transport.",
+      a: "We're at 13-15 Puckle Street, Moonee Ponds VIC 3039. Free on-site and street parking available. We're 10 minutes from the city and close to public transport.",
     },
   ];
 
@@ -279,7 +279,7 @@ export default function ScorePage() {
           color: "rgba(255,255,255,0.35)",
         }}
       >
-        Stride Physiotherapy & Health Group · 13 Puckle St, Moonee Ponds VIC 3039 ·{" "}
+        Stride Physiotherapy & Health Group · 13-15 Puckle St, Moonee Ponds VIC 3039 ·{" "}
         <a href="tel:+61483918427" style={{ color: "inherit", textDecoration: "none" }} onClick={() => fireGtag(CONV.phoneCall)}>0483 918 427</a>
       </footer>
 

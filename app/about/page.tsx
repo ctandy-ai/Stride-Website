@@ -222,8 +222,8 @@ export default function AboutPage() {
             }}
           >
             <strong style={{ color: "#fff" }}>Clinic hours:</strong>{" "}
-            Mon–Fri 7:30am–7:30pm &nbsp;·&nbsp; Sat 7:30am–1pm &nbsp;·&nbsp; Sun 9am–2pm (Acute Sports Injury Clinic)
-            &nbsp;·&nbsp; 13 Puckle St, Moonee Ponds
+            Mon–Thu 6am–7:30pm &nbsp;·&nbsp; Fri 6am–5pm &nbsp;·&nbsp; Sat 7:30–11:30am &nbsp;·&nbsp; Sun 9am–2pm (Acute Sports Injury Clinic)
+            &nbsp;·&nbsp; 13-15 Puckle St, Moonee Ponds
           </p>
         </div>
 

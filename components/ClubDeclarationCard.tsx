@@ -13,7 +13,7 @@ export default function ClubDeclarationCard() {
     if (!email.trim()) return;
     const subject = encodeURIComponent("Stride Sports Injury Clinic — Club Declaration Form");
     const body = encodeURIComponent(
-      `Hi,\n\nFollowing your assessment at Stride Sports Physio & Performance, please find your Club Declaration form below.\n\nThis form needs to be completed by your club secretary and submitted with your Physician Report to marshaflclaims.com.au to process your sports insurance claim.\n\nClub Declaration form:\n${CLUB_DEC_URL}\n\nIf you have any questions, please don't hesitate to contact us.\n\nStride Sports Physio & Performance\n13 Puckle St, Moonee Ponds VIC 3039\n0483 918 427`
+      `Hi,\n\nFollowing your assessment at Stride Sports Physio & Performance, please find your Club Declaration form below.\n\nThis form needs to be completed by your club secretary and submitted with your Physician Report to marshaflclaims.com.au to process your sports insurance claim.\n\nClub Declaration form:\n${CLUB_DEC_URL}\n\nIf you have any questions, please don't hesitate to contact us.\n\nStride Sports Physio & Performance\n13-15 Puckle St, Moonee Ponds VIC 3039\n0483 918 427`
     );
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${subject}&body=${body}`;
     window.open(gmailUrl, "_blank");

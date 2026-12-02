@@ -516,7 +516,7 @@ export default function InjuryPageTemplate({
                   color: "rgba(255,255,255,0.38)",
                 }}
               >
-                13 Puckle St, Moonee Ponds
+                13-15 Puckle St, Moonee Ponds
               </p>
             </div>
           </div>

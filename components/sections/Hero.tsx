@@ -298,9 +298,9 @@ export default function Hero() {
             alignItems: "center",
           }}
         >
-          <span>13 Puckle St, Moonee Ponds</span>
-          <span>Mon–Fri 7:30am–7:30pm</span>
-          <span>Sat 7:30am–1pm</span>
+          <span>13-15 Puckle St, Moonee Ponds</span>
+          <span>Mon–Thu 6am–7:30pm</span>
+          <span>Fri 6am–5pm · Sat 7:30–11:30am</span>
           <Link
             href="/acute-sports-injury-clinic"
             style={{

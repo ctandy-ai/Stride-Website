@@ -778,7 +778,7 @@ export default function PerformancePrograms() {
                 lineHeight: 1,
               }}
             >
-              13 Puckle St
+              13-15 Puckle St
             </div>
           </div>
         </div>
@@ -2840,7 +2840,7 @@ export default function PerformancePrograms() {
               color: "rgba(255,255,255,0.35)",
             }}
           >
-            13 Puckle St, Moonee Ponds · Blueprint Testing Session $279
+            13-15 Puckle St, Moonee Ponds · Blueprint Testing Session $279
           </p>
         </motion.div>
       </section>

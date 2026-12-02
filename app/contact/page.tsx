@@ -34,7 +34,7 @@ export default function ContactPage() {
             lineHeight: 1.7,
           }}
         >
-          Stride Sports Physio &amp; Performance — 13 Puckle Street, Moonee Ponds.
+          Stride Sports Physio &amp; Performance — 13-15 Puckle Street, Moonee Ponds.
         </p>
       </div>
 
@@ -76,7 +76,7 @@ export default function ContactPage() {
                 Address
               </div>
               <p style={{ color: "#fff", fontSize: "1rem", lineHeight: 1.6, margin: 0 }}>
-                13 Puckle Street<br />
+                13-15 Puckle Street<br />
                 Moonee Ponds VIC 3039
               </p>
             </div>
@@ -138,8 +138,9 @@ export default function ContactPage() {
                 Hours
               </div>
               <p style={{ color: "rgba(255,255,255,0.80)", fontSize: "0.95rem", lineHeight: 1.8, margin: 0 }}>
-                Mon–Fri 7:30am–7:30pm<br />
-                Sat 7:30am–1pm<br />
+                Mon–Thu 6am–7:30pm<br />
+                Fri 6am–5pm<br />
+                Sat 7:30–11:30am<br />
                 Sun 9am–2pm <span style={{ color: "rgba(255,255,255,0.45)", fontSize: "0.85rem" }}>(Acute Sports Injury Clinic)</span>
               </p>
             </div>

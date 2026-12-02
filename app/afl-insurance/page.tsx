@@ -269,7 +269,7 @@ ${form.phone||""}`;
                 </p>
               </div>
               <p style={{color:"rgba(255,255,255,0.45)",fontSize:"0.82rem",margin:0}}>
-                Stride Sports Physio · 13 Puckle St, Moonee Ponds · 0483 918 427 · info@stridephysiohealth.com.au
+                Stride Sports Physio · 13-15 Puckle St, Moonee Ponds · 0483 918 427 · info@stridephysiohealth.com.au
               </p>
             </StepCard>
 
@@ -661,7 +661,7 @@ ${form.phone||""}`;
               <PrintRow label="Claimant's name" value={form.name}/>
               <PrintRow label="Physician / Physio name" value={clinician.name}/>
               <PrintRow label="Practice" value="Stride Sports Physio & Performance"/>
-              <PrintRow label="Address" value="13 Puckle Street, Moonee Ponds VIC 3039"/>
+              <PrintRow label="Address" value="13-15 Puckle Street, Moonee Ponds VIC 3039"/>
               <PrintRow label="Phone" value={clinician.phone}/>
               <PrintRow label="Email" value={clinician.email}/>
               {clinician.provider&&<PrintRow label="Provider number" value={clinician.provider}/>}

@@ -81,7 +81,7 @@ We will NEVER sell your personal or health information to third parties. We will
           {
             title: "10. Contact Us",
             content: `Privacy Officer: Chris Tandy
-Address: 13 Puckle Street, Moonee Ponds VIC 3039
+Address: 13-15 Puckle Street, Moonee Ponds VIC 3039
 Phone: 0483 918 427
 Email: admin@stridephysiohealth.com.au
 Website: www.stridephysiohealth.com.au`,

@@ -38,8 +38,8 @@ export default function Footer() {
           <p style={{ fontSize: "0.9rem", lineHeight: 1.7, color: "rgba(255,255,255,0.45)" }}>
             Sports injury rehab physiotherapists in Moonee Ponds. Structured, sport-specific rehabilitation from first appointment to return to play.
             <br /><br />
-            <strong style={{ color: "rgba(255,255,255,0.45)" }}>13 Puckle Street, Moonee Ponds VIC 3039</strong><br />
-            Mon–Fri 7:30am–7:30pm · Sat 7:30am–1pm · Sun 9am–2pm (Acute Clinic)
+            <strong style={{ color: "rgba(255,255,255,0.45)" }}>13-15 Puckle Street, Moonee Ponds VIC 3039</strong><br />
+            Mon–Thu 6am–7:30pm · Fri 6am–5pm · Sat 7:30–11:30am · Sun 9am–2pm (Acute Clinic)
           </p>
         </div>
         <div>

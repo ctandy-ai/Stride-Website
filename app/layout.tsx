@@ -81,7 +81,7 @@ export default function RootLayout({
               "priceRange": "$$",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "13 Puckle Street",
+                "streetAddress": "13-15 Puckle Street",
                 "addressLocality": "Moonee Ponds",
                 "addressRegion": "VIC",
                 "postalCode": "3039",
@@ -93,8 +93,9 @@ export default function RootLayout({
                 "longitude": 144.9169
               },
               "openingHoursSpecification": [
-                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:30", "closes": "19:30" },
-                { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "13:00" },
+                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "06:00", "closes": "19:30" },
+                { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "06:00", "closes": "17:00" },
+                { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "11:30" },
                 { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00" }
               ],
               "areaServed": ["Moonee Ponds","Essendon","Ascot Vale","Flemington","Strathmore","Niddrie","Keilor East"]

@@ -20,8 +20,9 @@ function openBookingModal() {
 
 // Opening hours sourced from existing JSON-LD schema in layout.tsx
 const HOURS = [
-  { days: "Monday – Friday", time: "7:30 am – 7:30 pm" },
-  { days: "Saturday", time: "7:30 am – 1:00 pm" },
+  { days: "Monday – Thursday", time: "6:00 am – 7:30 pm" },
+  { days: "Friday", time: "6:00 am – 5:00 pm" },
+  { days: "Saturday", time: "7:30 am – 11:30 am" },
   { days: "Sunday", time: "9:00 am – 2:00 pm (Acute Clinic)" },
 ];
 
@@ -78,7 +79,7 @@ export default function MooneePonds() {
                 marginBottom: 32,
               }}
             >
-              We&rsquo;re at 13 Puckle Street, Moonee Ponds, a short trip
+              We&rsquo;re at 13-15 Puckle Street, Moonee Ponds, a short trip
               from Essendon, Essendon North, Ascot Vale, Flemington,
               Strathmore, Aberfeldie, Niddrie, Keilor East and Maribyrnong.
               We work with local clubs including Oak Park FC and Doutta Stars
@@ -155,7 +156,7 @@ export default function MooneePonds() {
             }}
           >
             <iframe
-              title="Stride Sports Physio — 13 Puckle St Moonee Ponds"
+              title="Stride Sports Physio — 13-15 Puckle St Moonee Ponds"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0!2d144.9169!3d-37.7652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4e5e6e5e5e%3A0x0!2s13+Puckle+St%2C+Moonee+Ponds+VIC+3039!5e0!3m2!1sen!2sau!4v1"
               width="100%"
               height="100%"

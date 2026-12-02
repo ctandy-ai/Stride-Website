@@ -72,7 +72,7 @@ export default function CTA() {
           No referral needed &nbsp;·&nbsp; Private health claimable &nbsp;·&nbsp; Same-week appointments usually available
         </p>
         <div style={{ color: "rgba(255,255,255,0.35)", fontSize: "0.82rem" }}>
-          Sunday walk-in clinic, 9am–2pm · 13 Puckle St, Moonee Ponds
+          Sunday walk-in clinic, 9am–2pm · 13-15 Puckle St, Moonee Ponds
         </div>
       </motion.div>
     </div>
