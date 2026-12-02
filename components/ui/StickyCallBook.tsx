@@ -6,9 +6,17 @@
 import { fireGtag, CONV } from "@/lib/conversions";
 
 const PHONE = "tel:+61483918427";
-const PHONE_DISPLAY = "0483 918 427";
 const BOOKING_URL =
   "https://stride-physiotherapy-and-health-group.au1.cliniko.com/bookings";
+
+function handleBook() {
+  // Open lead capture modal if available on this page, otherwise fall back to Cliniko
+  if (typeof (window as any).openModal === "function") {
+    (window as any).openModal();
+  } else {
+    window.open(BOOKING_URL, "_blank", "noopener");
+  }
+}
 
 export default function StickyCallBook() {
   return (
@@ -36,10 +44,8 @@ export default function StickyCallBook() {
           </svg>
           Call
         </a>
-        <a
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener"
+        <button
+          onClick={handleBook}
           className="sticky-call-book__btn sticky-call-book__btn--book"
         >
           <svg
@@ -58,7 +64,7 @@ export default function StickyCallBook() {
             <line x1="3" y1="10" x2="21" y2="10" />
           </svg>
           Book online
-        </a>
+        </button>
       </div>
 
       <style>{`
@@ -113,6 +119,7 @@ export default function StickyCallBook() {
             background: var(--blue, #1b90f5);
             color: #fff;
             border: 1px solid transparent;
+            cursor: pointer;
           }
 
           /* Bottom padding so content isn't hidden behind the bar */

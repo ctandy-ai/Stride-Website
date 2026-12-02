@@ -10,6 +10,14 @@ const BOOKING_URL =
 const PHONE = "tel:+61483918427";
 const PHONE_DISPLAY = "0483 918 427";
 
+function openBookingModal() {
+  if (typeof (window as any).openModal === "function") {
+    (window as any).openModal();
+  } else {
+    window.open(BOOKING_URL, "_blank", "noopener");
+  }
+}
+
 // Opening hours sourced from existing JSON-LD schema in layout.tsx
 const HOURS = [
   { days: "Monday – Friday", time: "7:30 am – 7:30 pm" },
@@ -119,14 +127,13 @@ export default function MooneePonds() {
 
             {/* CTA buttons */}
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener"
+              <button
+                onClick={openBookingModal}
                 className="btn btn-primary"
+                style={{ cursor: "pointer" }}
               >
                 Book my assessment
-              </a>
+              </button>
               <a
                 href={PHONE}
                 className="btn btn-secondary"
