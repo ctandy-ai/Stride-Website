@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { pushDataLayerEvent, CONV } from "@/lib/conversions";
 
 const questions = [
   {
@@ -156,6 +157,8 @@ export default function InjuryQuiz() {
         }),
       });
     } catch {}
+    // Fire GTM conversion event regardless of API success
+    pushDataLayerEvent(CONV.leadForm, { value: 1.0, currency: "AUD" });
     setPhase("result");
     setSubmitting(false);
   };
