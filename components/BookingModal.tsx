@@ -1,4 +1,5 @@
 "use client";
+import { LEAD_ENDPOINT } from "@/lib/api";
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -109,7 +110,7 @@ export default function BookingModal() {
       consent_marketing_at: consentMarketing ? new Date().toISOString() : null,
     });
     try {
-      await fetch("https://api.stridephysiohealth.com.au/lead", {
+      await fetch(`${LEAD_ENDPOINT}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: payload,

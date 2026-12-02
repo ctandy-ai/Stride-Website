@@ -1,4 +1,5 @@
 "use client";
+import { LEAD_ENDPOINT } from "@/lib/api";
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -146,7 +147,7 @@ export default function InjuryQuiz() {
     const b = getBand(total);
     setBand(b);
     try {
-      await fetch("https://api.stridephysiohealth.com.au/lead", {
+      await fetch(`${LEAD_ENDPOINT}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
