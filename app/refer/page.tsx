@@ -39,7 +39,7 @@ const SCHEMA = {
           name: "What do you send back after assessment?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "After the Initial Assessment, we send the referring clinician a written summary: provisional diagnosis, identified deficits, program plan and return-to-sport target. We send updated progress reports at each phase transition and formal testing results when return-to-sport testing is completed. [CHRIS TO CONFIRM what's included in reports]",
+            text: "After the Initial Assessment, we send the referring clinician a written summary: provisional diagnosis, identified deficits, program plan and return-to-sport target. Phase reports are sent every 5–6 weeks covering strength LSI %, force plate results and hop test scores. Full return-to-sport testing results are sent with a clearance recommendation.",
           },
         },
         {
@@ -47,7 +47,7 @@ const SCHEMA = {
           name: "Do patients need a referral to book?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Patients can book directly without a referral. If you are referring a patient, an email or phone call to the clinic is the simplest approach. We will contact the patient directly to confirm.",
+            text: "No. Patients can book directly without a referral. If you are referring a patient, email info@stridephysiohealth.com.au or call 0483 918 427. We will contact the patient within 1 business day to confirm and book.",
           },
         },
       ],
@@ -110,7 +110,7 @@ export default function ReferPage() {
             <p style={{ color: "rgba(255,255,255,0.72)", fontSize: "1.05rem", lineHeight: 1.78, maxWidth: 640 }}>
               We provide structured, testing-based rehabilitation for athletes after surgical reconstruction.
               You&rsquo;ll receive a written assessment summary, progress updates at each phase and
-              formal testing results before return-to-sport clearance. [CHRIS TO CONFIRM what reports include]
+              formal testing results before return-to-sport clearance. 
             </p>
           </div>
         </section>
@@ -158,10 +158,10 @@ export default function ReferPage() {
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: 16, maxWidth: 660 }}>
               {[
-                { label: "Initial Assessment summary", detail: "Written report after the first session: diagnosis, identified deficits, program plan and return-to-sport target. [CHRIS TO CONFIRM]" },
-                { label: "Phase transition reports", detail: "Progress update at each phase transition — what testing was completed, results and what the next phase looks like. [CHRIS TO CONFIRM]" },
-                { label: "Return-to-sport testing results", detail: "Formal testing results (strength symmetry, hop tests, sport-specific tasks) with clearance recommendation. [CHRIS TO CONFIRM]" },
-                { label: "Direct communication", detail: "Call or email the clinic at any time for a progress update. We&rsquo;re available during clinic hours: Mon–Thu 6am–7:30pm, Fri 6am–5pm, Sat 7:30–11:30am." },
+                { label: "Initial Assessment summary", detail: "Written after the Initial Assessment: findings, provisional diagnosis, program plan by phase, return-to-sport target and next review date." },
+                { label: "Phase reports (every 5–6 weeks)", detail: "Sent after each testing block: strength results (LSI %), force plate data, hop test results, phase status and plan for the next block." },
+                { label: "Return-to-sport testing results", detail: "Full test battery results — quad and hamstring LSI %, hop battery LSI %, force plate jump/landing symmetry — with clearance recommendation." },
+                { label: "Direct communication", detail: "Call or email the clinic at any time for a progress update. We&rsquo;re available during clinic hours: Mon–Thu 6am–7:30pm · Fri 6am–5pm · Sat 7:30–11:30am." },
               ].map(({ label, detail }) => (
                 <div key={label} style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
                   <div style={{ width: 20, height: 20, borderRadius: "50%", background: "var(--blue)", flexShrink: 0, marginTop: 2, display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -219,7 +219,7 @@ export default function ReferPage() {
               Refer online.
             </h2>
             <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.85rem", marginBottom: 32 }}>
-              We&rsquo;ll contact your patient within 1 business day to confirm and book. [CHRIS TO CONFIRM response time]
+              We&rsquo;ll contact your patient within 1 business day to confirm and book. 
             </p>
             {submitted ? (
               <div style={{ background: "rgba(27,144,245,0.1)", border: "1px solid rgba(27,144,245,0.3)", borderRadius: 10, padding: "32px 24px", textAlign: "center" }}>

@@ -22,8 +22,7 @@ export default function ACLPrehab() {
             </h1>
             <p style={{ color: "rgba(255,255,255,0.72)", fontSize: "1.05rem", lineHeight: 1.78, maxWidth: 640, marginBottom: 32 }}>
               If you&rsquo;ve torn your ACL and surgery is planned, the weeks before your operation
-              are not wasted time. Getting your knee as strong as possible before surgery typically
-              improves how you recover after it. [CHRIS TO CONFIRM general claim]
+              are not wasted time. Getting your knee as strong as possible before surgery gives you a better starting point post-op.
             </p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
               <button className="btn btn-primary" onClick={openModal}>Book my assessment →</button>
@@ -42,7 +41,7 @@ export default function ACLPrehab() {
               {[
                 {
                   heading: "You start post-op in a better position",
-                  body: "After ACL reconstruction, quad strength drops significantly. If you go into surgery with more quad strength, the starting point post-op is higher. ",
+                  body: "After ACL reconstruction, quad strength drops — that's expected. If you go into surgery with more quad strength, the starting point post-op is higher.",
                 },
                 {
                   heading: "Swelling and range of motion are managed before surgery",
@@ -73,15 +72,15 @@ export default function ACLPrehab() {
               What it involves.
             </h2>
             <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.95rem", lineHeight: 1.78, maxWidth: 640, marginBottom: 24 }}>
-              Prehab typically runs for 4–8 weeks before surgery, depending on your surgery date and what state your knee is in when you first come in. [CHRIS TO CONFIRM] If surgery is booked quickly, we work with the time available.
+              Prehab typically runs for 4–8 weeks before surgery, depending on your surgery date and what state your knee is in when you first come in. If surgery is booked quickly, we work with the time available.
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 16 }}>
               {[
                 { label: "Swelling management", detail: "Ice, compression and gentle movement to reduce effusion before surgery." },
                 { label: "Quad activation", detail: "Quad sets and straight-leg raises — the exercises you'll need post-op, practiced before." },
-                { label: "Strength building", detail: "Leg press, step-ups and split squats within comfortable range. Goal is to maximise pre-op strength. [CHRIS TO CONFIRM]" },
+                { label: "Strength building", detail: "Leg press, step-ups and split squats within comfortable range. Goal is to maximise pre-op strength." },
                 { label: "Hip and glute strength", detail: "Often neglected but important for protecting the knee post-op during early rehab." },
-                { label: "Range of motion", detail: "Regaining full extension and as much flexion as comfortable. Surgery outcomes are typically better when the knee goes in with good range of motion. [CHRIS TO CONFIRM]" },
+                { label: "Range of motion", detail: "Regaining full extension and as much flexion as comfortable. Operating on a swollen knee with restricted range is not ideal. Getting range of motion as good as possible before surgery helps." },
                 { label: "Fitness maintenance", detail: "Bike, pool or other conditioning to stay fit before the post-op period where activity is restricted." },
               ].map(({ label, detail }) => (
                 <div key={label} style={{ background: "rgba(255,255,255,0.04)", borderRadius: 10, padding: "18px 16px" }}>

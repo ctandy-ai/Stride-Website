@@ -156,7 +156,7 @@ export default function ContactPage() {
               onClick={() => fireGtag(CONV.clinikoClick)}
               style={{ display: "inline-block" }}
             >
-              Book Online →
+              Book my assessment →
             </a>
           </div>
 

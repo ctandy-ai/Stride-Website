@@ -6,25 +6,25 @@ const tests = [
   {
     name: "Quad strength testing",
     icon: "💪",
-    what: "We measure how much force your quad (the reconstructed side) can produce compared to your other leg. This is called the limb symmetry index (LSI). A commonly used target is 90% or greater before return to contact sport. [CHRIS TO CONFIRM threshold]",
+    what: "We measure how much force your quad (the reconstructed side) can produce compared to your other leg. This is called the limb symmetry index (LSI). The target is ≥90% limb symmetry index (LSI) before return to contact sport.",
     why: "Quad weakness is the main modifiable risk factor for ACL re-rupture. The graft replaces the ligament, but the muscles around the knee have to do the job of protecting it.",
   },
   {
     name: "Hop tests",
     icon: "🦘",
-    what: "A series of single-leg hop tasks that test your knee's ability to produce and absorb force. Typically includes single-leg hop for distance, triple hop, crossover hop and timed 6-metre hop. We compare the reconstructed leg to the other side. [CHRIS TO CONFIRM which tests you use]",
+    what: "A series of single-leg hop tasks that test your knee's ability to produce and absorb force. The battery includes single-leg hop for distance, triple hop, crossover hop and timed 6-metre hop. We compare the reconstructed leg to the other side. The target is ≥90% LSI across all tests.",
     why: "Hop tests measure functional performance — the kind of force your knee encounters when you're running, cutting and landing. Strength in the gym doesn't always translate.",
   },
   {
     name: "Sport-specific tasks",
     icon: "⚽",
-    what: "Depending on your sport, we assess cutting, pivoting, kicking mechanics, sprint speed and reactive agility. These are tested at match-realistic speed, not controlled gym conditions. [CHRIS TO CONFIRM]",
+    what: "Depending on your sport, we assess cutting, pivoting, kicking mechanics, sprint speed and reactive agility. These are tested at match-realistic speed, not controlled gym conditions. ",
     why: "Return-to-sport testing that only happens in a clinical setting misses the demands of actual sport. We want to see how your knee handles the stuff that actually matters.",
   },
   {
     name: "Force plates",
     icon: "📊",
-    what: "Force plate testing measures how evenly you load both legs during landing and jumping tasks. Asymmetries in landing mechanics are a risk factor for re-injury that isn't always visible to the eye.",
+    what: "Force plate testing measures how evenly you use both legs during landing and jumping tasks. Asymmetries in landing mechanics are a risk factor for re-injury that isn't always visible to the eye.",
     why: "Athletes can pass strength and hop tests while still landing with significant asymmetry. Force plates make that visible.",
   },
 ];
@@ -96,7 +96,7 @@ export default function ACLReturnToSportTesting() {
               Testing doesn&rsquo;t happen just at the end of rehab. We test at key milestones throughout — typically at the phase transitions — so you have objective data on your progress and we can adjust the program when targets aren&rsquo;t being met.
             </p>
             <p style={{ color: "rgba(255,255,255,0.72)", fontSize: "0.97rem", lineHeight: 1.78, maxWidth: 640 }}>
-              The formal return-to-sport testing battery happens when you&rsquo;re approaching the end of rehab and your physio thinks you&rsquo;re close to ready. If you pass, you get cleared. If you don&rsquo;t, we know exactly what&rsquo;s holding you back and what to work on. [CHRIS TO CONFIRM]
+              The formal return-to-sport testing battery happens when you&rsquo;re approaching the end of rehab and your physio thinks you&rsquo;re close to ready. If you pass, you get cleared. If you don&rsquo;t, we know exactly what&rsquo;s holding you back and what to work on. 
             </p>
           </div>
         </section>

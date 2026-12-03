@@ -28,7 +28,7 @@ const phases = [
       "Exercises: quad sets, straight-leg raises, heel slides. Crutches used initially and gradually discarded as weight-bearing becomes comfortable. The knee should not lock up — extension work is a priority from day one.",
       "What you can do: upper body training, stationary bike (low resistance, full revolution as tolerated), pool walking when wound is healed.",
     ],
-    gate: "Full knee extension, minimal swelling, single-leg stance without compensation [CHRIS TO CONFIRM]",
+    gate: "Full knee extension, minimal swelling, single-leg stance without compensation",
     link: null,
   },
   {
@@ -39,10 +39,10 @@ const phases = [
     icon: "💪",
     content: [
       "This phase is primarily about quad strength. The quad is the muscle most affected by ACL reconstruction — it switches off and needs to be retrained deliberately.",
-      "Exercises: leg press, step-ups, split squats, cycling. The hamstring graft site (if applicable) also needs graduated loading. Closed-chain exercises are introduced before open-chain.",
+      "Exercises: leg press, step-ups, split squats, cycling. The hamstring graft site (if applicable) needs gradual strengthening alongside the quad work. Closed-chain exercises are introduced before open-chain.",
       "No running yet. Cardiovascular work via bike and pool. This is a good time to build upper body and hip strength.",
     ],
-    gate: "Quad strength symmetry >60% compared to opposite leg [CHRIS TO CONFIRM]",
+    gate: "Quad strength ≥60% LSI; builds toward ≥90% LSI for return-to-sport clearance",
     link: null,
   },
   {
@@ -56,7 +56,7 @@ const phases = [
       "Change of direction, cutting and lateral movement are introduced progressively once straight-line running is comfortable. Reactive agility drills come after controlled agility.",
       "Sport-specific conditioning increases through this phase. Running volume and intensity build using a structured program.",
     ],
-    gate: "Quad strength >70%, hop symmetry >70%, running mechanics assessed [CHRIS TO CONFIRM]",
+    gate: "Quad strength ≥90% LSI, hop symmetry ≥90% LSI, running mechanics clear",
     link: null,
   },
   {
@@ -69,7 +69,7 @@ const phases = [
       "Full team training reintroduction. This is broken into stages: non-contact drills first, then modified contact, then full contact. The progression is deliberate — not because the knee can't handle it, but because the whole system (strength, agility, confidence) needs time.",
       "Formal return-to-sport testing is completed before full competition. Passing testing is what clears you to play, not reaching a certain week.",
     ],
-    gate: "Return-to-sport testing passed: quad symmetry, hop tests and sport-specific tasks [CHRIS TO CONFIRM] — see testing page",
+    gate: "Return-to-sport testing: quad ≥90% LSI, hop battery ≥90% LSI, force plate symmetry, sport-specific tasks — see testing page",
     link: { href: "/acl-rehab/return-to-sport-testing", label: "What return-to-sport testing involves" },
   },
   {
