@@ -16,7 +16,7 @@ export default function HipGroinRehabPage() {
         },
         {
           title: "Rest without rehabilitation",
-          body: "Groin injuries respond poorly to rest alone. Active management — progressive loading, strength work, movement retraining — produces better outcomes than passive treatment.",
+          body: "Groin injuries respond poorly to rest alone. Active management — progressive exercise, strength work, movement retraining — is what gets them right.",
         },
         {
           title: "Ignoring the hip's role in sport",

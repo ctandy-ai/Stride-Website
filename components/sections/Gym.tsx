@@ -40,7 +40,7 @@ export default function Gym() {
         </p>
         <div style={{ display: "flex", flexDirection: "column", gap: 16, marginBottom: 32 }}>
           {[
-            { n: "01", title: "Clinician-supervised every session", body: "Not a PT. A physiotherapist who knows your injury history, your sport, and exactly what you should and shouldn\'t be loading." },
+            { n: "01", title: "Clinician-supervised every session", body: "Not a PT. A physiotherapist who knows your injury history, your sport, and exactly what you should and shouldn\'t be doing in the gym." },
             { n: "02", title: "Built for competitive athletes", body: "Sessions are programmed for people with real training goals — not office workers looking to move better." },
             { n: "03", title: "Four athletes per session — book ahead", body: "Access is unlimited. Sessions cap at four athletes so everyone gets coached properly. Book your spot ahead — it\'s included in your weekly fee if you\'re on the Accelerator or a performance program." },
           ].map((card, i) => (

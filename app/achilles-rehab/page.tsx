@@ -33,15 +33,15 @@ export default function AchillesRehabPage() {
           },
           {
             title: "No progressive return-to-run protocol",
-            body: "Going from walking to running without a structured loading program is how Achilles injuries recur. Return-to-run needs to be planned, progressive and monitored.",
+            body: "Going from walking to running without a structured program is how Achilles injuries recur. Return-to-run needs to be planned, progressive and monitored.",
           },
           {
             title: "Missing the underlying cause",
             body: "Achilles injuries rarely happen in isolation. Calf strength deficits, ankle stiffness, hip weakness — understanding what drove the injury matters as much as treating the tendon.",
           },
         ]}
-        approach="We assess the full kinetic chain — not just the tendon. Calf strength and endurance are tested, ankle ROM assessed, and running/jumping mechanics screened. Your program is built around progressive tendon loading (heavy slow resistance, then plyometric loading, then sport-specific) with a structured return-to-run protocol."
-        timeline="Most Achilles tendinopathies respond in 8–12 weeks with proper loading. Partial or full ruptures (non-surgical) require 3–6 months. Surgical repair: 6–12 months."
+        approach="We assess the full kinetic chain — not just the tendon. Calf strength and endurance are tested, ankle ROM assessed, and running/jumping mechanics screened. Your program is built around progressive tendon work (heavy slow resistance, then plyometrics, then sport-specific) with a structured return-to-run protocol."
+        timeline="Most Achilles tendinopathies respond in 8–12 weeks with the right program. Partial or full ruptures (non-surgical) require 3–6 months. Surgical repair: 6–12 months."
         faqs={faqs}
         sports={["Running", "AFL / football", "Soccer", "Basketball"]}
         showAfterRehab={true}

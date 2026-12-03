@@ -40,7 +40,7 @@ export default function AnkleRehabPage() {
             body: "Returning as soon as pain settles is how 70%+ of athletes re-sprain. Functional return criteria — hop testing, cutting, sport-specific agility — need to be met before you play.",
           },
         ]}
-        approach="We assess ligament integrity, peroneal muscle strength, ankle ROM and balance. Rehabilitation is progressive — swelling and range of motion first, then strength and balance, then sport-specific loading and agility. Return to sport is criteria-based, not time-based."
+        approach="We assess ligament integrity, peroneal muscle strength, ankle ROM and balance. Rehabilitation is progressive — swelling and range of motion first, then strength and balance, then sport-specific movement and agility. Return to sport is criteria-based, not time-based."
         timeline="Grade I sprains: 1–2 weeks. Grade II: 3–6 weeks. Grade III (complete tear): 6–12 weeks. Chronic instability with repeated sprains may take longer to address the underlying deficits."
         faqs={faqs}
         sports={["AFL / football", "Soccer", "Netball", "Basketball", "Combat sports"]}

@@ -15,8 +15,8 @@ export default function ShoulderRehabPage() {
           body: "Not all shoulder injuries are rotator cuff tears. Labral pathology, instability, AC joint injuries, and biceps tendinopathy all present differently and require different management.",
         },
         {
-          title: "Avoiding loading when loading is needed",
-          body: "Rotator cuff tendons respond to progressive load. Avoiding overhead work indefinitely doesn't rehabilitate the tendon — it weakens it. Controlled, progressive loading is the evidence base.",
+          title: "Avoiding exercise when exercise is needed",
+          body: "Rotator cuff tendons respond to progressive strengthening. Avoiding overhead work indefinitely doesn't rehabilitate the tendon — it weakens it. Controlled, progressive exercise is what works.",
         },
         {
           title: "No return-to-sport criteria",
@@ -36,7 +36,7 @@ export default function ShoulderRehabPage() {
         },
         {
           q: "How long until I can lift overhead again?",
-          a: "Depends on the injury. For tendinopathy, overhead loading is often reintroduced within weeks — progressively. Surgical cases typically begin overhead work at 3–4 months post-op.",
+          a: "Depends on the injury. For tendinopathy, overhead work is often reintroduced within weeks — progressively. Surgical cases typically begin overhead work at 3–4 months post-op.",
         },
       ]}
     sports={["AFL / football", "Swimming", "Combat sports", "Netball", "Tennis"]}
