@@ -39,7 +39,7 @@ const phases = [
   {
     n: "02",
     title: "Phase 2 — Strength Foundation",
-    body: "Weeks 6–16. Goal: rebuild quad and hamstring strength through progressive loading. Key: no pain with loading, full ROM. We track LSI (Limb Symmetry Index) every session.",
+    body: "Weeks 6–16. Goal: rebuild quad and hamstring strength. Key: no pain with exercise, full ROM. We track LSI (Limb Symmetry Index) every session.",
   },
   {
     n: "03",
@@ -48,7 +48,7 @@ const phases = [
   },
   {
     n: "04",
-    title: "Phase 4 — Sport-Specific Loading",
+    title: "Phase 4 — Sport-Specific Training",
     body: "Months 7–10. Return to sport training, full agility work, position-specific demands. Criteria: LSI >90%, hop test symmetry >90%.",
   },
   {
@@ -96,7 +96,7 @@ const faqs = [
   },
   {
     q: "Do you work with athletes post-surgery or pre-surgery?",
-    a: "Both. Pre-surgery 'prehab' improves outcomes significantly. We can start your program before surgery and transition seamlessly into the post-surgical pathway.",
+    a: "Both. We can start your program before surgery and transition seamlessly into the post-surgical pathway.",
   },
   {
     q: "Is the cost covered by private health insurance?",
@@ -528,9 +528,8 @@ export default function ACLRehabPage() {
                 lineHeight: 1.65,
               }}
             >
-              Timeline is a guide, not a guarantee. Every athlete progresses
-              differently. What we guarantee is that you won&apos;t be cleared
-              before you&apos;re ready.
+              Timeline is a typical range. Every athlete progresses differently.
+              You won&apos;t be cleared before your testing says you&apos;re ready.
             </p>
           </div>
         </section>

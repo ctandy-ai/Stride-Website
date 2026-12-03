@@ -28,7 +28,7 @@ const phases: ReconPhase[] = [
     phase: "Phase 4",
     title: "Return to sport preparation",
     typically: "weeks 20–32",
-    what: "Sport-specific drills: throwing progressions for overhead athletes, tackle preparation for contact sports. Load is built gradually and monitored. Contact training is introduced at the end of this phase.",
+    what: "Sport-specific drills: throwing progressions for overhead athletes, tackle preparation for contact sports. Volume and intensity are built gradually and monitored. Contact training is introduced at the end of this phase.",
     gate: "Strength symmetry ≥90% LSI, force plate symmetry, sport-specific tasks at full speed",
   },
 ];

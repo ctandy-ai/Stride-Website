@@ -21,7 +21,7 @@ const phases: ReconPhase[] = [
     phase: "Phase 3",
     title: "Running and change of direction",
     typically: "weeks 16–28",
-    what: "Straight-line running progresses to cutting and change of direction. Kicking mechanics assessed for footballers. Load is tracked and built systematically — this phase is where re-injury risk is highest if rushed.",
+    what: "Straight-line running progresses to cutting and change of direction. Kicking mechanics assessed for footballers. Volume and intensity are tracked and built systematically — this phase is where re-injury risk is highest if rushed.",
     gate: "Hip strength symmetry >80%, running mechanics assessed ",
   },
   {

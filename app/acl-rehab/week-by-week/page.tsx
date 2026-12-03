@@ -11,7 +11,7 @@ const phases = [
     typically: "4–8 weeks before surgery",
     icon: "🏋️",
     content: [
-      "If the timing allows, building quad and hamstring strength before surgery gives you a better starting point post-op. Athletes who come in with higher pre-op strength typically reach their strength targets faster after reconstruction.",
+      "If the timing allows, building quad and hamstring strength before surgery gives you a better starting point post-op.",
       "In this phase: swelling management, quad activation, single-leg work where possible, maintaining fitness. The knee doesn't have to feel great for prehab to be useful.",
     ],
     gate: null,

@@ -44,7 +44,7 @@ const faqs: ReconFAQ[] = [
   },
   {
     q: "Can I swim or cycle while my Achilles is recovering?",
-    a: "Pool walking and swimming are usually possible from around weeks 4–6 when wound healing allows. Stationary cycling in a boot begins around the same time. These let you maintain cardiovascular fitness without loading the repair. ",
+    a: "Pool walking and swimming are usually possible from around weeks 4–6 when wound healing allows. Stationary cycling in a boot begins around the same time. These let you maintain cardiovascular fitness without stressing the repair. ",
   },
   {
     q: "I'm a runner. Will I be able to run at the same level after repair?",
