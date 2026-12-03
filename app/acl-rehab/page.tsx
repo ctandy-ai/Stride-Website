@@ -750,10 +750,13 @@ export default function ACLRehabPage() {
 
         {/* Related */}
         <div style={{ background: "var(--off)", padding: "40px var(--px)", textAlign: "center" }}>
-          <div style={{ color: "var(--muted)", fontSize: "0.75rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>Related</div>
+          <div style={{ color: "var(--muted)", fontSize: "0.75rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>In this hub</div>
           <div style={{ display: "flex", gap: 20, justifyContent: "center", flexWrap: "wrap" }}>
+            <a href="/acl-rehab/week-by-week" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>Week by week →</a>
+            <a href="/acl-rehab/return-to-sport-testing" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>Return-to-sport testing →</a>
+            <a href="/acl-rehab/prehab" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>Prehab →</a>
             <a href="/knee-pain-athletes" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>Knee pain in athletes →</a>
-            <a href="/hamstring-rehab" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>Hamstring &amp; calf →</a>
+            <a href="/refer" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>For surgeons &amp; GPs →</a>
           </div>
         </div>
 
