@@ -22,9 +22,9 @@ const tests = [
     why: "Return-to-sport testing that only happens in a clinical setting misses the demands of actual sport. We want to see how your knee handles the stuff that actually matters.",
   },
   {
-    name: "Force plates [CHRIS TO CONFIRM]",
+    name: "Force plates",
     icon: "📊",
-    what: "Force plate testing measures how evenly you load both legs during landing and jumping tasks. Asymmetries in landing mechanics are a risk factor for re-injury that isn't always visible to the eye. [CHRIS TO CONFIRM if force plates are used at Stride]",
+    what: "Force plate testing measures how evenly you load both legs during landing and jumping tasks. Asymmetries in landing mechanics are a risk factor for re-injury that isn't always visible to the eye.",
     why: "Athletes can pass strength and hop tests while still landing with significant asymmetry. Force plates make that visible.",
   },
 ];

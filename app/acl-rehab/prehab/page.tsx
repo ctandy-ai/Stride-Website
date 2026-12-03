@@ -42,7 +42,7 @@ export default function ACLPrehab() {
               {[
                 {
                   heading: "You start post-op in a better position",
-                  body: "After ACL reconstruction, quad strength drops significantly. If you go into surgery with more quad strength, the starting point post-op is higher. Athletes who do prehab typically reach their strength targets in Phase 2 faster than those who don't. [CHRIS TO CONFIRM]",
+                  body: "After ACL reconstruction, quad strength drops significantly. If you go into surgery with more quad strength, the starting point post-op is higher. ",
                 },
                 {
                   heading: "Swelling and range of motion are managed before surgery",

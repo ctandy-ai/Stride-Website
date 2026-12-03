@@ -126,7 +126,7 @@ export default function ReferPage() {
               {[
                 {
                   method: "Email",
-                  value: "info@stridephysiohealth.com.au", // [CHRIS TO CONFIRM — use a specific referral email?]
+                  value: "info@stridephysiohealth.com.au",
                   detail: "Include patient name, contact number, diagnosis and surgery date if applicable.",
                 },
                 {
@@ -134,11 +134,7 @@ export default function ReferPage() {
                   value: "0483 918 427",
                   detail: "Call during clinic hours. We&rsquo;ll take the referral details and contact the patient directly.",
                 },
-                {
-                  method: "Fax",
-                  value: "[CHRIS TO CONFIRM]",
-                  detail: "Fax referral letters with patient details and clinical summary.",
-                },
+
               ].map(({ method, value, detail }) => (
                 <div key={method} style={{ background: "rgba(255,255,255,0.04)", borderRadius: 10, padding: "24px 20px", borderTop: "3px solid var(--blue)" }}>
                   <div style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.72rem", fontFamily: "var(--font-dm-mono)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 8 }}>{method}</div>
@@ -207,10 +203,7 @@ export default function ReferPage() {
               Background.
             </h2>
             <p style={{ color: "rgba(255,255,255,0.72)", fontSize: "0.97rem", lineHeight: 1.78, maxWidth: 640, marginBottom: 16 }}>
-              Across our team, we hold qualifications in sports physiotherapy and have worked in NRL, AFL
-              and community sport environments. The frameworks we apply to reconstruction rehab — phase-based
-              progressions, objective strength and hop testing, sport-specific return-to-sport criteria —
-              are informed by that experience and current evidence. [CHRIS TO CONFIRM team quals and what to include]
+              Our team, past and present, has worked with Melbourne Storm (NRL), Essendon FC’s VFL program and the Western Bulldogs.
             </p>
             <Link href="/about" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.9rem" }}>
               About the team →
