@@ -748,6 +748,34 @@ export default function ACLRehabPage() {
           </div>
         </section>
 
+        {/* Sports we see this in */}
+        <section style={{ background: "#0a1927", borderTop: "1px solid rgba(255,255,255,0.07)", padding: "32px var(--px)" }}>
+          <div style={{ maxWidth: 860, margin: "0 auto", display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+            <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase" }}>Sports we see this in</span>
+            {["AFL / football", "Soccer", "Netball", "Basketball", "Skiing", "Combat sports"].map(s => (
+              <span key={s} style={{ background: "rgba(255,255,255,0.07)", color: "rgba(255,255,255,0.65)", fontSize: "0.82rem", padding: "4px 12px", borderRadius: 20, border: "1px solid rgba(255,255,255,0.1)" }}>{s}</span>
+            ))}
+          </div>
+        </section>
+
+        {/* After rehab */}
+        <section style={{ background: "var(--navy)", borderTop: "1px solid rgba(255,255,255,0.07)", padding: "48px var(--px)" }}>
+          <div style={{ maxWidth: 860, margin: "0 auto" }}>
+            <div style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.72rem", fontFamily: "var(--font-dm-mono)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 10 }}>After rehab</div>
+            <h3 style={{ fontFamily: "var(--font-bebas)", fontSize: "clamp(1.6rem,3.5vw,2.4rem)", color: "#fff", lineHeight: 1, marginBottom: 10 }}>Performance programs.</h3>
+            <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.92rem", lineHeight: 1.7, maxWidth: 500, marginBottom: 20 }}>Once you’re cleared to return, the Return to Perform program ($185 per week) rebuilds your physical output for your sport — speed, power and sport-specific conditioning, not just basic rehab exercises.</p>
+            <a href="/performance-programs" className="btn btn-primary" style={{ textDecoration: "none" }}>Performance programs →</a>
+          </div>
+        </section>
+
+        {/* Surgeon / GP refer link */}
+        <section style={{ background: "#0a1927", borderTop: "1px solid rgba(255,255,255,0.07)", padding: "24px var(--px)" }}>
+          <div style={{ maxWidth: 860, margin: "0 auto", display: "flex", alignItems: "center", gap: 16 }}>
+            <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.85rem" }}>Are you a surgeon or GP?</span>
+            <a href="/refer" style={{ color: "var(--blue)", fontWeight: 700, fontSize: "0.85rem" }}>Refer a patient →</a>
+          </div>
+        </section>
+
         {/* Related */}
         <div style={{ background: "var(--off)", padding: "40px var(--px)", textAlign: "center" }}>
           <div style={{ color: "var(--muted)", fontSize: "0.75rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>Related</div>

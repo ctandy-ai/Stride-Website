@@ -39,6 +39,8 @@ export default function HipGroinRehabPage() {
           a: "Usually yes, with modification. Lower body work may need to be adjusted, but maintaining fitness and upper body strength during rehabilitation is always the goal.",
         },
       ]}
-    />
+    sports={["AFL / football", "Soccer", "Running", "Netball"]}
+      showAfterRehab={true}
+      />
   );
 }

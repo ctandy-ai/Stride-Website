@@ -39,6 +39,8 @@ export default function ShoulderRehabPage() {
           a: "Depends on the injury. For tendinopathy, overhead loading is often reintroduced within weeks — progressively. Surgical cases typically begin overhead work at 3–4 months post-op.",
         },
       ]}
-    />
+    sports={["AFL / football", "Swimming", "Combat sports", "Netball", "Tennis"]}
+      showAfterRehab={true}
+      />
   );
 }

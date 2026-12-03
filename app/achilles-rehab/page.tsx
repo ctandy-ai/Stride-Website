@@ -43,6 +43,8 @@ export default function AchillesRehabPage() {
         approach="We assess the full kinetic chain — not just the tendon. Calf strength and endurance are tested, ankle ROM assessed, and running/jumping mechanics screened. Your program is built around progressive tendon loading (heavy slow resistance, then plyometric loading, then sport-specific) with a structured return-to-run protocol."
         timeline="Most Achilles tendinopathies respond in 8–12 weeks with proper loading. Partial or full ruptures (non-surgical) require 3–6 months. Surgical repair: 6–12 months."
         faqs={faqs}
+        sports={["Running", "AFL / football", "Soccer", "Basketball"]}
+        showAfterRehab={true}
       />
       <Script
         id="faq-schema"

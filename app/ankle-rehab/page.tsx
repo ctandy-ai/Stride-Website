@@ -43,6 +43,8 @@ export default function AnkleRehabPage() {
         approach="We assess ligament integrity, peroneal muscle strength, ankle ROM and balance. Rehabilitation is progressive — swelling and range of motion first, then strength and balance, then sport-specific loading and agility. Return to sport is criteria-based, not time-based."
         timeline="Grade I sprains: 1–2 weeks. Grade II: 3–6 weeks. Grade III (complete tear): 6–12 weeks. Chronic instability with repeated sprains may take longer to address the underlying deficits."
         faqs={faqs}
+        sports={["AFL / football", "Soccer", "Netball", "Basketball", "Combat sports"]}
+        showAfterRehab={true}
       />
       <Script
         id="faq-schema"
