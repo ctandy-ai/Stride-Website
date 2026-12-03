@@ -3,6 +3,7 @@
 // Sports Physio in Moonee Ponds — local SEO section
 // Brief: lower-middle of homepage, before FAQ
 
+import Link from "next/link";
 import { fireGtag, CONV } from "@/lib/conversions";
 
 const BOOKING_URL =
@@ -80,10 +81,12 @@ export default function MooneePonds() {
               }}
             >
               We&rsquo;re at 13-15 Puckle Street, Moonee Ponds, a short trip
-              from Essendon, Essendon North, Ascot Vale, Flemington,
-              Strathmore, Aberfeldie, Niddrie, Keilor East and Maribyrnong.
-              We work with local clubs including Oak Park FC and Doutta Stars
-              FC.
+              from{" "}
+              <Link href="/sports-physio-essendon" style={{ color: "var(--blue)" }}>Essendon</Link>,
+              {" "}
+              <Link href="/sports-physio-ascot-vale" style={{ color: "var(--blue)" }}>Ascot Vale</Link>,
+              {" "}Flemington, Strathmore, Aberfeldie, Niddrie, Keilor East and Maribyrnong.
+              We work with local clubs including Oak Park FC and Doutta Stars FC.
             </p>
 
             {/* Hours */}

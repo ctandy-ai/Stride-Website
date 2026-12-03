@@ -6,6 +6,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: base, lastModified: now, changeFrequency: "weekly", priority: 1.0 },
+    // Suburb pages
+    { url: `${base}/sports-physio-essendon`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/sports-physio-ascot-vale`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    // Injury pages
     { url: `${base}/acl-rehab`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/ankle-rehab`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/shoulder-rehab`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
