@@ -36,7 +36,7 @@ export default function Gym() {
           Whether you&apos;re in active rehab or pushing your performance, our gym sessions bridge the gap between the treatment room and the field.
         </p>
         <p className="bt" style={{ marginBottom: 28, padding: "14px 18px", background: "rgba(27,144,245,0.08)", border: "1px solid rgba(27,144,245,0.2)", borderRadius: 8 }}>
-          <strong>Already on the Rehab Accelerator or a performance program?</strong> These sessions are included in your weekly fee. Book your spot like everyone else.
+          <strong>Already on the Return to Perform or a performance program?</strong> These sessions are included in your weekly fee. Book your spot like everyone else.
         </p>
         <div style={{ display: "flex", flexDirection: "column", gap: 16, marginBottom: 32 }}>
           {[

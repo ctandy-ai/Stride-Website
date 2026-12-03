@@ -21,7 +21,7 @@ const testimonials = [
     av: "AW",
   },
   {
-    text: "The Rehab Accelerator is genuinely different to anything I've tried before. I had a written plan after my first appointment — timelines, milestones, the whole thing. I knew exactly where I was at every step of the way.",
+    text: "The Return to Perform is genuinely different to anything I've tried before. I had a written plan after my first appointment — timelines, milestones, the whole thing. I knew exactly where I was at every step of the way.",
     em: "I had a written plan after my first appointment",
     name: "Marcus T.",
     role: "Netball · State League",
