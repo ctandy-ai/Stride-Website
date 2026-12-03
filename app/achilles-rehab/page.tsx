@@ -4,7 +4,7 @@ import Script from "next/script";
 const faqs = [
   {
     q: "Do I need surgery for an Achilles rupture?",
-    a: "Not always. Non-surgical management of Achilles ruptures with early functional rehabilitation produces comparable outcomes to surgical repair in many cases. We'll assess your injury and give you an honest recommendation.",
+    a: "Not always. Non-surgical management of Achilles ruptures with early functional rehabilitation has comparable results to surgical repair in many cases. We'll assess your injury and give you an honest recommendation.",
   },
   {
     q: "Can I still train with Achilles pain?",
