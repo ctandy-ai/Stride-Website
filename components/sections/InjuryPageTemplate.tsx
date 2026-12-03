@@ -33,7 +33,7 @@ const STEPS = [
   {
     n: "03",
     title: "Choose your pathway",
-    body: "Session by session ($145/consult) or the Rehab Accelerator program ($185/week, all-inclusive with weekly physio, coached gym sessions and direct access).",
+    body: "Session by session ($145/consult) or the Return to Perform program ($185/week, all-inclusive with weekly physio, coached gym sessions and direct access).",
   },
   {
     n: "04",
@@ -408,7 +408,7 @@ export default function InjuryPageTemplate({
               }}
             >
               After both sessions, you choose your pathway — session by session
-              ($145/consult) or the Rehab Accelerator program ($185/week,
+              ($145/consult) or the Return to Perform program ($185/week,
               all-inclusive).
             </p>
             <button className="btn btn-primary" onClick={openModal}>

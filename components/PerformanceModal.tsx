@@ -244,7 +244,7 @@ export default function PerformanceModal() {
                 {/* Honeypot — hidden from users, catches bots */}
                 <input type="text" name="website" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" value={honeypot} onChange={e => setHoneypot(e.target.value)} />
                 {/* Marketing consent */}
-                <label style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)', cursor: 'pointer', marginBottom: 12 }}>
+                <label style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.78rem', color: 'rgba(0,0,0,0.5)', cursor: 'pointer', marginBottom: 12 }}>
                   <input
                     type="checkbox"
                     checked={consentMarketing}

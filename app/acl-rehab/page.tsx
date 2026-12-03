@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     q: "Can I still train while rehabbing my ACL?",
-    a: "Yes. The Rehab Accelerator program keeps you training throughout your recovery — we just change what and how. Maintaining fitness, strength in unaffected areas, and psychological readiness is part of the program.",
+    a: "Yes. The Return to Perform program keeps you training throughout your recovery — we just change what and how. Maintaining fitness, strength in unaffected areas, and psychological readiness is part of the program.",
   },
   {
     q: "Do you work with athletes post-surgery or pre-surgery?",
@@ -666,7 +666,7 @@ export default function ACLRehabPage() {
                 }}
               >
                 After both sessions, you choose your pathway — session by session
-                ($145/consult) or the Rehab Accelerator program ($185/week,
+                ($145/consult) or the Return to Perform program ($185/week,
                 all-inclusive).
               </p>
               <button className="btn btn-primary" onClick={openModal}>

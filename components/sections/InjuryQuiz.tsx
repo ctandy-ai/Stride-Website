@@ -229,7 +229,7 @@ export default function InjuryQuiz() {
             Rehab Readiness Self-Check
           </div>
           <div style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.85rem", lineHeight: 1.6 }}>
-            5 questions to help identify gaps in your rehab — and start the right conversation with a physio.
+            6 questions to help identify gaps in your rehab — and start the right conversation with a physio.
           </div>
         </div>
 
